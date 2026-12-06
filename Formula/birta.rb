@@ -1,25 +1,25 @@
 class Birta < Formula
   desc "Preview markdown files in the browser with GitHub-style rendering"
   homepage "https://github.com/hugvit/birta"
-  version "0.22.0"
+  version "0.23.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hugvit/birta/releases/download/v0.22.0/birta-aarch64-apple-darwin.tar.xz"
-      sha256 "9af198addf4947e2de7e1bc9d88b39cbe8019e34608f188fa3e4d13c541f0f67"
+      url "https://github.com/hugvit/birta/releases/download/v0.23.0/birta-aarch64-apple-darwin.tar.xz"
+      sha256 "4665af06cad91a50b61aaa4e2c5cb7253399df59e1b0a3e96123e78b63ff9707"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugvit/birta/releases/download/v0.22.0/birta-x86_64-apple-darwin.tar.xz"
-      sha256 "2e7cd86ea1ed8a988d9350b59b7c75e48bba0c1300376268794a5fb2bc1fbc9c"
+      url "https://github.com/hugvit/birta/releases/download/v0.23.0/birta-x86_64-apple-darwin.tar.xz"
+      sha256 "d83eed84d58a5a6d7d5b07e0adbd3422892346e1dbe89168afd773d3746377da"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hugvit/birta/releases/download/v0.22.0/birta-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7be2b794ed90deda9c9f0f7bf03d1552fcfa0f1f71f3c29e03fc44a0d739d571"
+      url "https://github.com/hugvit/birta/releases/download/v0.23.0/birta-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a9872bd8126c532b82cd67113c401513a7bfe9336f325d490ff0a030e433620a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugvit/birta/releases/download/v0.22.0/birta-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b191927d5a53bb2cd7efe8f68ece57bc8a0f2a1ae4e431bba55ee54a3dc4b9fd"
+      url "https://github.com/hugvit/birta/releases/download/v0.23.0/birta-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b9c7503c8aef9698fb0490779431e56946a318d94423197715829e7162cc4386"
     end
   end
   license "MIT"
